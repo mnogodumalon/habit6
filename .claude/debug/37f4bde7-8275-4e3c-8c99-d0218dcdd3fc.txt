@@ -1,0 +1,500 @@
+2026-02-05T11:11:17.982Z [ERROR] Failed to save config with lock: Error: ENOENT: no such file or directory, lstat '/home/user/app/.claude.json'
+2026-02-05T11:11:17.983Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.535.1770289877983
+2026-02-05T11:11:17.983Z [DEBUG] Setting permissions for new file: 600
+2026-02-05T11:11:17.987Z [DEBUG] Temp file written successfully, size: 103 bytes
+2026-02-05T11:11:17.987Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.535.1770289877983 to /home/user/app/.claude.json
+2026-02-05T11:11:17.987Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-05T11:11:18.066Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2026-02-05T11:11:18.066Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2026-02-05T11:11:18.066Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2026-02-05T11:11:18.066Z [DEBUG] [LSP SERVER MANAGER] initialize() called
+2026-02-05T11:11:18.066Z [DEBUG] [LSP SERVER MANAGER] Calling getAllLspServers()
+2026-02-05T11:11:18.073Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.535.1770289878073
+2026-02-05T11:11:18.073Z [DEBUG] Preserving file permissions: 100600
+2026-02-05T11:11:18.075Z [DEBUG] Temp file written successfully, size: 183 bytes
+2026-02-05T11:11:18.075Z [DEBUG] Applied original permissions to temp file
+2026-02-05T11:11:18.075Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.535.1770289878073 to /home/user/app/.claude.json
+2026-02-05T11:11:18.075Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-05T11:11:18.102Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.535.1770289878102
+2026-02-05T11:11:18.102Z [DEBUG] Preserving file permissions: 100600
+2026-02-05T11:11:18.103Z [DEBUG] Temp file written successfully, size: 220 bytes
+2026-02-05T11:11:18.103Z [DEBUG] Applied original permissions to temp file
+2026-02-05T11:11:18.104Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.535.1770289878102 to /home/user/app/.claude.json
+2026-02-05T11:11:18.104Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-05T11:11:18.105Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.535.1770289878105
+2026-02-05T11:11:18.105Z [DEBUG] Preserving file permissions: 100600
+2026-02-05T11:11:18.106Z [DEBUG] Temp file written successfully, size: 255 bytes
+2026-02-05T11:11:18.106Z [DEBUG] Applied original permissions to temp file
+2026-02-05T11:11:18.106Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.535.1770289878105 to /home/user/app/.claude.json
+2026-02-05T11:11:18.106Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-05T11:11:18.108Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2026-02-05T11:11:18.137Z [DEBUG] Total LSP servers loaded: 0
+2026-02-05T11:11:18.153Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2026-02-05T11:11:18.153Z [DEBUG] LSP manager initialized with 0 servers
+2026-02-05T11:11:18.154Z [DEBUG] LSP server manager initialized successfully
+2026-02-05T11:11:18.154Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2026-02-05T11:11:18.298Z [DEBUG] Loading skills from directories: managed=/etc/claude-code/.claude/skills, user=/home/user/app/.claude/skills, project=/home/user/app/.claude/skills
+2026-02-05T11:11:18.298Z [DEBUG] >>>>> getPluginSkills CALLED <<<<<
+2026-02-05T11:11:18.468Z [DEBUG] Creating shell snapshot for bash (/bin/bash)
+2026-02-05T11:11:18.468Z [DEBUG] Looking for shell config file: /home/user/app/.bashrc
+2026-02-05T11:11:18.468Z [DEBUG] Shell config file not found: /home/user/app/.bashrc, creating snapshot with Claude Code defaults only
+2026-02-05T11:11:18.468Z [DEBUG] Snapshots directory: /home/user/app/.claude/shell-snapshots
+2026-02-05T11:11:18.469Z [DEBUG] Creating snapshot at: /home/user/app/.claude/shell-snapshots/snapshot-bash-1770289878468-2gzoky.sh
+2026-02-05T11:11:18.469Z [DEBUG] Shell binary exists: true
+2026-02-05T11:11:18.469Z [DEBUG] Execution timeout: 10000ms
+2026-02-05T11:11:18.471Z [DEBUG] Writing to temp file: /home/user/app/.claude/todos/37f4bde7-8275-4e3c-8c99-d0218dcdd3fc-agent-37f4bde7-8275-4e3c-8c99-d0218dcdd3fc.json.tmp.535.1770289878471
+2026-02-05T11:11:18.473Z [DEBUG] Temp file written successfully, size: 2 bytes
+2026-02-05T11:11:18.473Z [DEBUG] Renaming /home/user/app/.claude/todos/37f4bde7-8275-4e3c-8c99-d0218dcdd3fc-agent-37f4bde7-8275-4e3c-8c99-d0218dcdd3fc.json.tmp.535.1770289878471 to /home/user/app/.claude/todos/37f4bde7-8275-4e3c-8c99-d0218dcdd3fc-agent-37f4bde7-8275-4e3c-8c99-d0218dcdd3fc.json
+2026-02-05T11:11:18.473Z [DEBUG] File /home/user/app/.claude/todos/37f4bde7-8275-4e3c-8c99-d0218dcdd3fc-agent-37f4bde7-8275-4e3c-8c99-d0218dcdd3fc.json written atomically
+2026-02-05T11:11:18.474Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2026-02-05T11:11:18.474Z [DEBUG] Total plugin skills loaded: 0
+2026-02-05T11:11:18.474Z [DEBUG] Total plugin commands loaded: 0
+2026-02-05T11:11:18.474Z [DEBUG] Registered 0 hooks from 0 plugins
+2026-02-05T11:11:18.475Z [DEBUG] Loaded 0 unique skills (managed: 0, user: 0, project: 0, duplicates removed: 0)
+2026-02-05T11:11:18.476Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills
+2026-02-05T11:11:18.478Z [DEBUG] Total plugin agents loaded: 0
+2026-02-05T11:11:18.496Z [DEBUG] Getting matching hook commands for SessionStart with query: startup
+2026-02-05T11:11:18.496Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:11:18.496Z [DEBUG] Matched 0 unique hooks for query "startup" (0 before deduplication)
+2026-02-05T11:11:18.525Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.535.1770289878525
+2026-02-05T11:11:18.525Z [DEBUG] Preserving file permissions: 100600
+2026-02-05T11:11:18.526Z [DEBUG] Temp file written successfully, size: 337 bytes
+2026-02-05T11:11:18.526Z [DEBUG] Applied original permissions to temp file
+2026-02-05T11:11:18.526Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.535.1770289878525 to /home/user/app/.claude.json
+2026-02-05T11:11:18.526Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-05T11:11:18.527Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.535.1770289878527
+2026-02-05T11:11:18.527Z [DEBUG] Preserving file permissions: 100600
+2026-02-05T11:11:18.528Z [DEBUG] Temp file written successfully, size: 367 bytes
+2026-02-05T11:11:18.528Z [DEBUG] Applied original permissions to temp file
+2026-02-05T11:11:18.528Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.535.1770289878527 to /home/user/app/.claude.json
+2026-02-05T11:11:18.528Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-05T11:11:18.609Z [DEBUG] Git remote URL: null
+2026-02-05T11:11:18.609Z [DEBUG] No git remote URL found
+2026-02-05T11:11:18.609Z [DEBUG] Not in a GitHub repository, skipping path mapping update
+2026-02-05T11:11:18.620Z [DEBUG] Skills and commands included in Skill tool:
+2026-02-05T11:11:18.620Z [DEBUG] Slash commands included in SlashCommand tool:
+2026-02-05T11:11:18.628Z [DEBUG] Shell snapshot created successfully (366 bytes)
+2026-02-05T11:11:18.713Z [DEBUG] Getting matching hook commands for SubagentStart with query: Plan
+2026-02-05T11:11:18.713Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:11:18.713Z [DEBUG] Matched 0 unique hooks for query "Plan" (0 before deduplication)
+2026-02-05T11:11:18.746Z [DEBUG] Getting matching hook commands for SubagentStart with query: Explore
+2026-02-05T11:11:18.746Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:11:18.747Z [DEBUG] Matched 0 unique hooks for query "Explore" (0 before deduplication)
+2026-02-05T11:11:18.762Z [DEBUG] Total plugin output styles loaded: 0
+2026-02-05T11:11:18.784Z [DEBUG] Metrics opt-out API response: enabled=true, vcsLinking=false
+2026-02-05T11:11:18.824Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-05T11:11:18.824Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-05T11:11:18.825Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-05T11:11:18.825Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-05T11:11:18.827Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.535.1770289878827
+2026-02-05T11:11:18.827Z [DEBUG] Preserving file permissions: 100600
+2026-02-05T11:11:18.828Z [DEBUG] Temp file written successfully, size: 396 bytes
+2026-02-05T11:11:18.828Z [DEBUG] Applied original permissions to temp file
+2026-02-05T11:11:18.828Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.535.1770289878827 to /home/user/app/.claude.json
+2026-02-05T11:11:18.828Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-05T11:11:18.830Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2026-02-05T11:11:18.830Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:11:18.830Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-02-05T11:11:19.176Z [DEBUG] Stream started - received first chunk
+2026-02-05T11:11:20.229Z [DEBUG] Stream started - received first chunk
+2026-02-05T11:11:21.259Z [DEBUG] Stream started - received first chunk
+2026-02-05T11:11:22.649Z [DEBUG] executePreToolHooks called for tool: Read
+2026-02-05T11:11:22.650Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-02-05T11:11:22.650Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:11:22.650Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-02-05T11:11:22.664Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2026-02-05T11:11:22.664Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:11:22.664Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-02-05T11:11:22.693Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-05T11:11:22.693Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-05T11:11:22.693Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-05T11:11:22.693Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-05T11:11:22.707Z [DEBUG] Getting matching hook commands for SubagentStop with query: undefined
+2026-02-05T11:11:22.707Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:11:22.707Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-02-05T11:11:24.363Z [DEBUG] Getting matching hook commands for SubagentStop with query: undefined
+2026-02-05T11:11:24.363Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:11:24.363Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-02-05T11:11:24.599Z [DEBUG] Stream started - received first chunk
+2026-02-05T11:11:25.194Z [DEBUG] executePreToolHooks called for tool: Glob
+2026-02-05T11:11:25.194Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2026-02-05T11:11:25.194Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:11:25.194Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-02-05T11:11:25.194Z [DEBUG] executePreToolHooks called for tool: Read
+2026-02-05T11:11:25.195Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-02-05T11:11:25.195Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:11:25.195Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-02-05T11:11:25.203Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2026-02-05T11:11:25.203Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:11:25.203Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-02-05T11:11:26.923Z [DEBUG] Ripgrep first use test: PASSED (mode=builtin, path=/usr/local/lib/python3.14/site-packages/claude_agent_sdk/_bundled/claude)
+2026-02-05T11:11:26.987Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2026-02-05T11:11:26.987Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:11:26.987Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-02-05T11:11:26.995Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-05T11:11:26.995Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-05T11:11:26.995Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-05T11:11:26.995Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-05T11:11:28.956Z [DEBUG] Stream started - received first chunk
+2026-02-05T11:11:29.806Z [DEBUG] executePreToolHooks called for tool: Read
+2026-02-05T11:11:29.806Z [DEBUG] executePreToolHooks called for tool: Read
+2026-02-05T11:11:29.806Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-02-05T11:11:29.806Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:11:29.806Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-02-05T11:11:29.806Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-02-05T11:11:29.806Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:11:29.806Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-02-05T11:11:29.817Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2026-02-05T11:11:29.817Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:11:29.817Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-02-05T11:11:29.818Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2026-02-05T11:11:29.818Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:11:29.818Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-02-05T11:11:29.836Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-05T11:11:29.836Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-05T11:11:29.836Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-05T11:11:29.837Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-05T11:11:31.767Z [DEBUG] Stream started - received first chunk
+2026-02-05T11:11:35.463Z [DEBUG] executePreToolHooks called for tool: TodoWrite
+2026-02-05T11:11:35.464Z [DEBUG] Getting matching hook commands for PreToolUse with query: TodoWrite
+2026-02-05T11:11:35.464Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:11:35.464Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2026-02-05T11:11:35.466Z [DEBUG] Writing to temp file: /home/user/app/.claude/todos/37f4bde7-8275-4e3c-8c99-d0218dcdd3fc-agent-37f4bde7-8275-4e3c-8c99-d0218dcdd3fc.json.tmp.535.1770289895466
+2026-02-05T11:11:35.466Z [DEBUG] Preserving file permissions: 100600
+2026-02-05T11:11:35.467Z [DEBUG] Temp file written successfully, size: 714 bytes
+2026-02-05T11:11:35.467Z [DEBUG] Applied original permissions to temp file
+2026-02-05T11:11:35.467Z [DEBUG] Renaming /home/user/app/.claude/todos/37f4bde7-8275-4e3c-8c99-d0218dcdd3fc-agent-37f4bde7-8275-4e3c-8c99-d0218dcdd3fc.json.tmp.535.1770289895466 to /home/user/app/.claude/todos/37f4bde7-8275-4e3c-8c99-d0218dcdd3fc-agent-37f4bde7-8275-4e3c-8c99-d0218dcdd3fc.json
+2026-02-05T11:11:35.467Z [DEBUG] File /home/user/app/.claude/todos/37f4bde7-8275-4e3c-8c99-d0218dcdd3fc-agent-37f4bde7-8275-4e3c-8c99-d0218dcdd3fc.json written atomically
+2026-02-05T11:11:35.468Z [DEBUG] Getting matching hook commands for PostToolUse with query: TodoWrite
+2026-02-05T11:11:35.468Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:11:35.468Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2026-02-05T11:11:35.482Z [DEBUG] executePreToolHooks called for tool: Glob
+2026-02-05T11:11:35.482Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2026-02-05T11:11:35.482Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:11:35.483Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-02-05T11:11:36.382Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2026-02-05T11:11:36.382Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:11:36.382Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-02-05T11:11:36.393Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-05T11:11:36.393Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-05T11:11:36.393Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-05T11:11:36.393Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-05T11:11:37.986Z [ERROR] "AxiosError: Error\n    at NO (/$bunfs/root/claude:27:1143)\n    at <anonymous> (/$bunfs/root/claude:32:10054)\n    at emit (node:events:92:22)\n    at endReadableNT (internal:streams/readable:862:50)\n    at processTicksAndRejections (native:7:39)\n    at request (/$bunfs/root/claude:34:2147)\n    at processTicksAndRejections (native:7:39)"
+2026-02-05T11:11:39.519Z [DEBUG] Stream started - received first chunk
+2026-02-05T11:11:57.724Z [DEBUG] executePreToolHooks called for tool: Edit
+2026-02-05T11:11:57.724Z [DEBUG] Getting matching hook commands for PreToolUse with query: Edit
+2026-02-05T11:11:57.724Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:11:57.724Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2026-02-05T11:11:57.732Z [DEBUG] Writing to temp file: /home/user/app/src/index.css.tmp.535.1770289917731
+2026-02-05T11:11:57.732Z [DEBUG] Preserving file permissions: 100644
+2026-02-05T11:11:57.733Z [DEBUG] Temp file written successfully, size: 4515 bytes
+2026-02-05T11:11:57.733Z [DEBUG] Applied original permissions to temp file
+2026-02-05T11:11:57.733Z [DEBUG] Renaming /home/user/app/src/index.css.tmp.535.1770289917731 to /home/user/app/src/index.css
+2026-02-05T11:11:57.733Z [DEBUG] File /home/user/app/src/index.css written atomically
+2026-02-05T11:11:57.736Z [DEBUG] Getting matching hook commands for PostToolUse with query: Edit
+2026-02-05T11:11:57.736Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:11:57.736Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2026-02-05T11:11:57.749Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-05T11:11:57.749Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-05T11:11:57.750Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-05T11:11:57.750Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-05T11:11:59.661Z [DEBUG] Stream started - received first chunk
+2026-02-05T11:12:11.477Z [DEBUG] executePreToolHooks called for tool: Edit
+2026-02-05T11:12:11.477Z [DEBUG] Getting matching hook commands for PreToolUse with query: Edit
+2026-02-05T11:12:11.477Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:12:11.477Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2026-02-05T11:12:11.481Z [DEBUG] Writing to temp file: /home/user/app/src/index.css.tmp.535.1770289931481
+2026-02-05T11:12:11.481Z [DEBUG] Preserving file permissions: 100644
+2026-02-05T11:12:11.482Z [DEBUG] Temp file written successfully, size: 4948 bytes
+2026-02-05T11:12:11.482Z [DEBUG] Applied original permissions to temp file
+2026-02-05T11:12:11.482Z [DEBUG] Renaming /home/user/app/src/index.css.tmp.535.1770289931481 to /home/user/app/src/index.css
+2026-02-05T11:12:11.482Z [DEBUG] File /home/user/app/src/index.css written atomically
+2026-02-05T11:12:11.486Z [DEBUG] Getting matching hook commands for PostToolUse with query: Edit
+2026-02-05T11:12:11.486Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:12:11.486Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2026-02-05T11:12:11.497Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-05T11:12:11.497Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-05T11:12:11.497Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-05T11:12:11.497Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-05T11:12:12.793Z [ERROR] "AxiosError: Error\n    at NO (/$bunfs/root/claude:27:1143)\n    at <anonymous> (/$bunfs/root/claude:32:10054)\n    at emit (node:events:92:22)\n    at endReadableNT (internal:streams/readable:862:50)\n    at processTicksAndRejections (native:7:39)\n    at request (/$bunfs/root/claude:34:2147)\n    at processTicksAndRejections (native:7:39)"
+2026-02-05T11:12:14.132Z [DEBUG] Stream started - received first chunk
+2026-02-05T11:12:17.225Z [DEBUG] executePreToolHooks called for tool: Edit
+2026-02-05T11:12:17.226Z [DEBUG] Getting matching hook commands for PreToolUse with query: Edit
+2026-02-05T11:12:17.226Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:12:17.226Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2026-02-05T11:12:17.231Z [DEBUG] Writing to temp file: /home/user/app/src/index.css.tmp.535.1770289937231
+2026-02-05T11:12:17.233Z [DEBUG] Preserving file permissions: 100644
+2026-02-05T11:12:17.234Z [DEBUG] Temp file written successfully, size: 5419 bytes
+2026-02-05T11:12:17.234Z [DEBUG] Applied original permissions to temp file
+2026-02-05T11:12:17.234Z [DEBUG] Renaming /home/user/app/src/index.css.tmp.535.1770289937231 to /home/user/app/src/index.css
+2026-02-05T11:12:17.235Z [DEBUG] File /home/user/app/src/index.css written atomically
+2026-02-05T11:12:17.237Z [DEBUG] Getting matching hook commands for PostToolUse with query: Edit
+2026-02-05T11:12:17.237Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:12:17.237Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2026-02-05T11:12:17.252Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-05T11:12:17.252Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-05T11:12:17.252Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-05T11:12:17.252Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-05T11:12:19.000Z [DEBUG] Stream started - received first chunk
+2026-02-05T11:12:21.267Z [DEBUG] executePreToolHooks called for tool: TodoWrite
+2026-02-05T11:12:21.267Z [DEBUG] Getting matching hook commands for PreToolUse with query: TodoWrite
+2026-02-05T11:12:21.267Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:12:21.267Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2026-02-05T11:12:21.268Z [DEBUG] Writing to temp file: /home/user/app/.claude/todos/37f4bde7-8275-4e3c-8c99-d0218dcdd3fc-agent-37f4bde7-8275-4e3c-8c99-d0218dcdd3fc.json.tmp.535.1770289941268
+2026-02-05T11:12:21.268Z [DEBUG] Preserving file permissions: 100600
+2026-02-05T11:12:21.269Z [DEBUG] Temp file written successfully, size: 716 bytes
+2026-02-05T11:12:21.269Z [DEBUG] Applied original permissions to temp file
+2026-02-05T11:12:21.269Z [DEBUG] Renaming /home/user/app/.claude/todos/37f4bde7-8275-4e3c-8c99-d0218dcdd3fc-agent-37f4bde7-8275-4e3c-8c99-d0218dcdd3fc.json.tmp.535.1770289941268 to /home/user/app/.claude/todos/37f4bde7-8275-4e3c-8c99-d0218dcdd3fc-agent-37f4bde7-8275-4e3c-8c99-d0218dcdd3fc.json
+2026-02-05T11:12:21.269Z [DEBUG] File /home/user/app/.claude/todos/37f4bde7-8275-4e3c-8c99-d0218dcdd3fc-agent-37f4bde7-8275-4e3c-8c99-d0218dcdd3fc.json written atomically
+2026-02-05T11:12:21.270Z [DEBUG] Getting matching hook commands for PostToolUse with query: TodoWrite
+2026-02-05T11:12:21.270Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:12:21.270Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2026-02-05T11:12:21.281Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-02-05T11:12:21.281Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-02-05T11:12:21.281Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:12:21.281Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-02-05T11:12:21.292Z [DEBUG] No session environment scripts found
+2026-02-05T11:12:21.311Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-02-05T11:12:21.311Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:12:21.311Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-02-05T11:12:21.326Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-05T11:12:21.326Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-05T11:12:21.326Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-05T11:12:21.326Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-05T11:12:21.746Z [DEBUG] Stream started - received first chunk
+2026-02-05T11:12:23.562Z [DEBUG] Stream started - received first chunk
+2026-02-05T11:12:32.297Z [ERROR] "AxiosError: Error\n    at NO (/$bunfs/root/claude:27:1143)\n    at <anonymous> (/$bunfs/root/claude:32:10054)\n    at emit (node:events:92:22)\n    at endReadableNT (internal:streams/readable:862:50)\n    at processTicksAndRejections (native:7:39)\n    at request (/$bunfs/root/claude:34:2147)\n    at processTicksAndRejections (native:7:39)"
+2026-02-05T11:13:00.326Z [DEBUG] executePreToolHooks called for tool: Write
+2026-02-05T11:13:00.326Z [DEBUG] Getting matching hook commands for PreToolUse with query: Write
+2026-02-05T11:13:00.326Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:13:00.327Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2026-02-05T11:13:01.331Z [DEBUG] rg error (signal=undefined, code=ABORT_ERR, stderr: ), 16 results
+2026-02-05T11:13:01.331Z [ERROR] "AbortError: AbortError: The operation was aborted.\n    at unknown\n    at abortChildProcess (node:child_process:937:42)\n    at onAbortListener2 (node:child_process:35:24)\n    at abort (unknown)\n    at <anonymous> (/$bunfs/root/claude:4247:2197)"
+2026-02-05T11:13:01.332Z [DEBUG] Writing to temp file: /home/user/app/src/components/ShiftCard.tsx.tmp.535.1770289981332
+2026-02-05T11:13:01.360Z [DEBUG] Temp file written successfully, size: 2408 bytes
+2026-02-05T11:13:01.360Z [DEBUG] Renaming /home/user/app/src/components/ShiftCard.tsx.tmp.535.1770289981332 to /home/user/app/src/components/ShiftCard.tsx
+2026-02-05T11:13:01.360Z [DEBUG] File /home/user/app/src/components/ShiftCard.tsx written atomically
+2026-02-05T11:13:01.362Z [DEBUG] Getting matching hook commands for PostToolUse with query: Write
+2026-02-05T11:13:01.363Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:13:01.363Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2026-02-05T11:13:01.379Z [DEBUG] executePreToolHooks called for tool: Write
+2026-02-05T11:13:01.379Z [DEBUG] Getting matching hook commands for PreToolUse with query: Write
+2026-02-05T11:13:01.379Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:13:01.379Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2026-02-05T11:13:01.381Z [DEBUG] Writing to temp file: /home/user/app/src/components/EmployeeAvatar.tsx.tmp.535.1770289981381
+2026-02-05T11:13:01.382Z [DEBUG] Temp file written successfully, size: 1166 bytes
+2026-02-05T11:13:01.382Z [DEBUG] Renaming /home/user/app/src/components/EmployeeAvatar.tsx.tmp.535.1770289981381 to /home/user/app/src/components/EmployeeAvatar.tsx
+2026-02-05T11:13:01.382Z [DEBUG] File /home/user/app/src/components/EmployeeAvatar.tsx written atomically
+2026-02-05T11:13:01.384Z [DEBUG] Getting matching hook commands for PostToolUse with query: Write
+2026-02-05T11:13:01.384Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:13:01.385Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2026-02-05T11:13:01.396Z [DEBUG] executePreToolHooks called for tool: Write
+2026-02-05T11:13:01.396Z [DEBUG] Getting matching hook commands for PreToolUse with query: Write
+2026-02-05T11:13:01.396Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:13:01.396Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2026-02-05T11:13:01.397Z [DEBUG] Writing to temp file: /home/user/app/src/components/ShiftDialog.tsx.tmp.535.1770289981397
+2026-02-05T11:13:01.399Z [DEBUG] Temp file written successfully, size: 6049 bytes
+2026-02-05T11:13:01.399Z [DEBUG] Renaming /home/user/app/src/components/ShiftDialog.tsx.tmp.535.1770289981397 to /home/user/app/src/components/ShiftDialog.tsx
+2026-02-05T11:13:01.399Z [DEBUG] File /home/user/app/src/components/ShiftDialog.tsx written atomically
+2026-02-05T11:13:01.402Z [DEBUG] Getting matching hook commands for PostToolUse with query: Write
+2026-02-05T11:13:01.402Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:13:01.402Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2026-02-05T11:13:01.412Z [DEBUG] executePreToolHooks called for tool: Write
+2026-02-05T11:13:01.412Z [DEBUG] Getting matching hook commands for PreToolUse with query: Write
+2026-02-05T11:13:01.412Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:13:01.412Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2026-02-05T11:13:01.413Z [DEBUG] Writing to temp file: /home/user/app/src/components/EmployeeDialog.tsx.tmp.535.1770289981413
+2026-02-05T11:13:01.415Z [DEBUG] Temp file written successfully, size: 3661 bytes
+2026-02-05T11:13:01.415Z [DEBUG] Renaming /home/user/app/src/components/EmployeeDialog.tsx.tmp.535.1770289981413 to /home/user/app/src/components/EmployeeDialog.tsx
+2026-02-05T11:13:01.415Z [DEBUG] File /home/user/app/src/components/EmployeeDialog.tsx written atomically
+2026-02-05T11:13:01.419Z [DEBUG] Getting matching hook commands for PostToolUse with query: Write
+2026-02-05T11:13:01.419Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:13:01.419Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2026-02-05T11:13:01.430Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-05T11:13:01.430Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-05T11:13:01.431Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-05T11:13:01.431Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-05T11:13:03.401Z [DEBUG] Stream started - received first chunk
+2026-02-05T11:13:15.404Z [ERROR] "AxiosError: Error\n    at NO (/$bunfs/root/claude:27:1143)\n    at <anonymous> (/$bunfs/root/claude:32:10054)\n    at emit (node:events:92:22)\n    at endReadableNT (internal:streams/readable:862:50)\n    at processTicksAndRejections (native:7:39)\n    at request (/$bunfs/root/claude:34:2147)\n    at processTicksAndRejections (native:7:39)"
+2026-02-05T11:13:54.278Z [DEBUG] executePreToolHooks called for tool: Write
+2026-02-05T11:13:54.279Z [DEBUG] Getting matching hook commands for PreToolUse with query: Write
+2026-02-05T11:13:54.279Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:13:54.279Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2026-02-05T11:13:54.281Z [DEBUG] Writing to temp file: /home/user/app/src/pages/Dashboard.tsx.tmp.535.1770290034281
+2026-02-05T11:13:54.282Z [DEBUG] Temp file written successfully, size: 18258 bytes
+2026-02-05T11:13:54.282Z [DEBUG] Renaming /home/user/app/src/pages/Dashboard.tsx.tmp.535.1770290034281 to /home/user/app/src/pages/Dashboard.tsx
+2026-02-05T11:13:54.282Z [DEBUG] File /home/user/app/src/pages/Dashboard.tsx written atomically
+2026-02-05T11:13:54.284Z [DEBUG] Getting matching hook commands for PostToolUse with query: Write
+2026-02-05T11:13:54.284Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:13:54.285Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2026-02-05T11:13:54.296Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-05T11:13:54.296Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-05T11:13:54.296Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-05T11:13:54.296Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-05T11:13:56.515Z [DEBUG] Stream started - received first chunk
+2026-02-05T11:13:57.592Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-02-05T11:13:57.593Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-02-05T11:13:57.593Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:13:57.593Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-02-05T11:13:58.004Z [DEBUG] Stream started - received first chunk
+2026-02-05T11:13:58.102Z [DEBUG] Stream started - received first chunk
+2026-02-05T11:14:09.380Z [ERROR] "AxiosError: Error\n    at NO (/$bunfs/root/claude:27:1143)\n    at <anonymous> (/$bunfs/root/claude:32:10054)\n    at emit (node:events:92:22)\n    at endReadableNT (internal:streams/readable:862:50)\n    at processTicksAndRejections (native:7:39)\n    at request (/$bunfs/root/claude:34:2147)\n    at processTicksAndRejections (native:7:39)"
+2026-02-05T11:14:15.916Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-02-05T11:14:15.916Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:14:15.916Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-02-05T11:14:15.930Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-05T11:14:15.930Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-05T11:14:15.930Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-05T11:14:15.930Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-05T11:14:16.585Z [DEBUG] Stream started - received first chunk
+2026-02-05T11:14:18.041Z [DEBUG] Stream started - received first chunk
+2026-02-05T11:14:25.115Z [DEBUG] executePreToolHooks called for tool: TodoWrite
+2026-02-05T11:14:25.115Z [DEBUG] Getting matching hook commands for PreToolUse with query: TodoWrite
+2026-02-05T11:14:25.115Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:14:25.115Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2026-02-05T11:14:25.117Z [DEBUG] Writing to temp file: /home/user/app/.claude/todos/37f4bde7-8275-4e3c-8c99-d0218dcdd3fc-agent-37f4bde7-8275-4e3c-8c99-d0218dcdd3fc.json.tmp.535.1770290065117
+2026-02-05T11:14:25.117Z [DEBUG] Preserving file permissions: 100600
+2026-02-05T11:14:25.118Z [DEBUG] Temp file written successfully, size: 718 bytes
+2026-02-05T11:14:25.118Z [DEBUG] Applied original permissions to temp file
+2026-02-05T11:14:25.118Z [DEBUG] Renaming /home/user/app/.claude/todos/37f4bde7-8275-4e3c-8c99-d0218dcdd3fc-agent-37f4bde7-8275-4e3c-8c99-d0218dcdd3fc.json.tmp.535.1770290065117 to /home/user/app/.claude/todos/37f4bde7-8275-4e3c-8c99-d0218dcdd3fc-agent-37f4bde7-8275-4e3c-8c99-d0218dcdd3fc.json
+2026-02-05T11:14:25.118Z [DEBUG] File /home/user/app/.claude/todos/37f4bde7-8275-4e3c-8c99-d0218dcdd3fc-agent-37f4bde7-8275-4e3c-8c99-d0218dcdd3fc.json written atomically
+2026-02-05T11:14:25.120Z [DEBUG] Getting matching hook commands for PostToolUse with query: TodoWrite
+2026-02-05T11:14:25.120Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:14:25.120Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2026-02-05T11:14:25.137Z [DEBUG] executePreToolHooks called for tool: mcp__dashboard_tools__create_apps
+2026-02-05T11:14:25.137Z [DEBUG] Getting matching hook commands for PreToolUse with query: mcp__dashboard_tools__create_apps
+2026-02-05T11:14:25.137Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:14:25.137Z [DEBUG] Matched 0 unique hooks for query "mcp__dashboard_tools__create_apps" (0 before deduplication)
+2026-02-05T11:14:25.139Z [DEBUG] MCP server "dashboard_tools": Calling MCP tool: create_apps
+2026-02-05T11:14:26.595Z [DEBUG] MCP server "dashboard_tools": Tool 'create_apps' completed successfully in 1s
+2026-02-05T11:14:26.596Z [DEBUG] Getting matching hook commands for PostToolUse with query: mcp__dashboard_tools__create_apps
+2026-02-05T11:14:26.596Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:14:26.596Z [DEBUG] Matched 0 unique hooks for query "mcp__dashboard_tools__create_apps" (0 before deduplication)
+2026-02-05T11:14:26.603Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-05T11:14:26.603Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-05T11:14:26.603Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-05T11:14:26.603Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-05T11:14:30.033Z [DEBUG] Stream started - received first chunk
+2026-02-05T11:14:30.860Z [DEBUG] executePreToolHooks called for tool: mcp__dashboard_tools__create_apps
+2026-02-05T11:14:30.861Z [DEBUG] Getting matching hook commands for PreToolUse with query: mcp__dashboard_tools__create_apps
+2026-02-05T11:14:30.861Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:14:30.861Z [DEBUG] Matched 0 unique hooks for query "mcp__dashboard_tools__create_apps" (0 before deduplication)
+2026-02-05T11:14:30.863Z [DEBUG] MCP server "dashboard_tools": Calling MCP tool: create_apps
+2026-02-05T11:14:30.987Z [ERROR] "AxiosError: Error\n    at NO (/$bunfs/root/claude:27:1143)\n    at <anonymous> (/$bunfs/root/claude:32:10054)\n    at emit (node:events:92:22)\n    at endReadableNT (internal:streams/readable:862:50)\n    at processTicksAndRejections (native:7:39)\n    at request (/$bunfs/root/claude:34:2147)\n    at processTicksAndRejections (native:7:39)"
+2026-02-05T11:14:31.577Z [DEBUG] MCP server "dashboard_tools": Tool 'create_apps' completed successfully in 714ms
+2026-02-05T11:14:31.578Z [DEBUG] Getting matching hook commands for PostToolUse with query: mcp__dashboard_tools__create_apps
+2026-02-05T11:14:31.578Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:14:31.578Z [DEBUG] Matched 0 unique hooks for query "mcp__dashboard_tools__create_apps" (0 before deduplication)
+2026-02-05T11:14:31.587Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-05T11:14:31.587Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-05T11:14:31.587Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-05T11:14:31.587Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-05T11:14:33.566Z [DEBUG] Stream started - received first chunk
+2026-02-05T11:14:35.523Z [DEBUG] executePreToolHooks called for tool: mcp__dashboard_tools__create_apps
+2026-02-05T11:14:35.523Z [DEBUG] Getting matching hook commands for PreToolUse with query: mcp__dashboard_tools__create_apps
+2026-02-05T11:14:35.523Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:14:35.523Z [DEBUG] Matched 0 unique hooks for query "mcp__dashboard_tools__create_apps" (0 before deduplication)
+2026-02-05T11:14:35.524Z [DEBUG] MCP server "dashboard_tools": Calling MCP tool: create_apps
+2026-02-05T11:14:36.427Z [DEBUG] MCP server "dashboard_tools": Tool 'create_apps' completed successfully in 903ms
+2026-02-05T11:14:36.428Z [DEBUG] Getting matching hook commands for PostToolUse with query: mcp__dashboard_tools__create_apps
+2026-02-05T11:14:36.428Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:14:36.428Z [DEBUG] Matched 0 unique hooks for query "mcp__dashboard_tools__create_apps" (0 before deduplication)
+2026-02-05T11:14:36.434Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-05T11:14:36.434Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-05T11:14:36.434Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-05T11:14:36.434Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-05T11:14:38.436Z [DEBUG] Stream started - received first chunk
+2026-02-05T11:14:40.259Z [DEBUG] executePreToolHooks called for tool: mcp__dashboard_tools__create_apps
+2026-02-05T11:14:40.259Z [DEBUG] Getting matching hook commands for PreToolUse with query: mcp__dashboard_tools__create_apps
+2026-02-05T11:14:40.259Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:14:40.259Z [DEBUG] Matched 0 unique hooks for query "mcp__dashboard_tools__create_apps" (0 before deduplication)
+2026-02-05T11:14:40.260Z [DEBUG] MCP server "dashboard_tools": Calling MCP tool: create_apps
+2026-02-05T11:14:41.003Z [DEBUG] MCP server "dashboard_tools": Tool 'create_apps' completed successfully in 743ms
+2026-02-05T11:14:41.003Z [DEBUG] Getting matching hook commands for PostToolUse with query: mcp__dashboard_tools__create_apps
+2026-02-05T11:14:41.003Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:14:41.003Z [DEBUG] Matched 0 unique hooks for query "mcp__dashboard_tools__create_apps" (0 before deduplication)
+2026-02-05T11:14:41.009Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-05T11:14:41.009Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-05T11:14:41.009Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-05T11:14:41.009Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-05T11:14:42.899Z [DEBUG] Stream started - received first chunk
+2026-02-05T11:14:46.652Z [ERROR] "AxiosError: Error\n    at NO (/$bunfs/root/claude:27:1143)\n    at <anonymous> (/$bunfs/root/claude:32:10054)\n    at emit (node:events:92:22)\n    at endReadableNT (internal:streams/readable:862:50)\n    at processTicksAndRejections (native:7:39)\n    at request (/$bunfs/root/claude:34:2147)\n    at processTicksAndRejections (native:7:39)"
+2026-02-05T11:14:47.078Z [DEBUG] executePreToolHooks called for tool: mcp__dashboard_tools__generate_typescript
+2026-02-05T11:14:47.078Z [DEBUG] Getting matching hook commands for PreToolUse with query: mcp__dashboard_tools__generate_typescript
+2026-02-05T11:14:47.078Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:14:47.078Z [DEBUG] Matched 0 unique hooks for query "mcp__dashboard_tools__generate_typescript" (0 before deduplication)
+2026-02-05T11:14:47.081Z [DEBUG] MCP server "dashboard_tools": Calling MCP tool: generate_typescript
+2026-02-05T11:14:47.096Z [DEBUG] MCP server "dashboard_tools": Tool 'generate_typescript' completed successfully in 15ms
+2026-02-05T11:14:47.097Z [DEBUG] Getting matching hook commands for PostToolUse with query: mcp__dashboard_tools__generate_typescript
+2026-02-05T11:14:47.097Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:14:47.097Z [DEBUG] Matched 0 unique hooks for query "mcp__dashboard_tools__generate_typescript" (0 before deduplication)
+2026-02-05T11:14:47.109Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-05T11:14:47.109Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-05T11:14:47.109Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-05T11:14:47.109Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-05T11:14:49.409Z [DEBUG] Stream started - received first chunk
+2026-02-05T11:14:53.376Z [DEBUG] executePreToolHooks called for tool: TodoWrite
+2026-02-05T11:14:53.376Z [DEBUG] Getting matching hook commands for PreToolUse with query: TodoWrite
+2026-02-05T11:14:53.376Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:14:53.376Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2026-02-05T11:14:53.377Z [DEBUG] Writing to temp file: /home/user/app/.claude/todos/37f4bde7-8275-4e3c-8c99-d0218dcdd3fc-agent-37f4bde7-8275-4e3c-8c99-d0218dcdd3fc.json.tmp.535.1770290093377
+2026-02-05T11:14:53.377Z [DEBUG] Preserving file permissions: 100600
+2026-02-05T11:14:53.378Z [DEBUG] Temp file written successfully, size: 720 bytes
+2026-02-05T11:14:53.378Z [DEBUG] Applied original permissions to temp file
+2026-02-05T11:14:53.378Z [DEBUG] Renaming /home/user/app/.claude/todos/37f4bde7-8275-4e3c-8c99-d0218dcdd3fc-agent-37f4bde7-8275-4e3c-8c99-d0218dcdd3fc.json.tmp.535.1770290093377 to /home/user/app/.claude/todos/37f4bde7-8275-4e3c-8c99-d0218dcdd3fc-agent-37f4bde7-8275-4e3c-8c99-d0218dcdd3fc.json
+2026-02-05T11:14:53.378Z [DEBUG] File /home/user/app/.claude/todos/37f4bde7-8275-4e3c-8c99-d0218dcdd3fc-agent-37f4bde7-8275-4e3c-8c99-d0218dcdd3fc.json written atomically
+2026-02-05T11:14:53.380Z [DEBUG] Getting matching hook commands for PostToolUse with query: TodoWrite
+2026-02-05T11:14:53.380Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:14:53.380Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2026-02-05T11:14:53.390Z [DEBUG] executePreToolHooks called for tool: Read
+2026-02-05T11:14:53.390Z [DEBUG] executePreToolHooks called for tool: Read
+2026-02-05T11:14:53.390Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-02-05T11:14:53.390Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:14:53.390Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-02-05T11:14:53.390Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-02-05T11:14:53.390Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:14:53.390Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-02-05T11:14:53.395Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2026-02-05T11:14:53.395Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:14:53.396Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-02-05T11:14:53.396Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2026-02-05T11:14:53.396Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:14:53.396Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-02-05T11:14:53.410Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-05T11:14:53.410Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-05T11:14:53.410Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-05T11:14:53.410Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-05T11:14:55.163Z [DEBUG] Stream started - received first chunk
+2026-02-05T11:15:02.148Z [ERROR] "AxiosError: Error\n    at NO (/$bunfs/root/claude:27:1143)\n    at <anonymous> (/$bunfs/root/claude:32:10054)\n    at emit (node:events:92:22)\n    at endReadableNT (internal:streams/readable:862:50)\n    at processTicksAndRejections (native:7:39)\n    at request (/$bunfs/root/claude:34:2147)\n    at processTicksAndRejections (native:7:39)"
+2026-02-05T11:15:51.489Z [DEBUG] executePreToolHooks called for tool: Write
+2026-02-05T11:15:51.489Z [DEBUG] Getting matching hook commands for PreToolUse with query: Write
+2026-02-05T11:15:51.489Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:15:51.489Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2026-02-05T11:15:51.494Z [DEBUG] Writing to temp file: /home/user/app/src/pages/Dashboard.tsx.tmp.535.1770290151494
+2026-02-05T11:15:51.494Z [DEBUG] Preserving file permissions: 100600
+2026-02-05T11:15:51.495Z [DEBUG] Temp file written successfully, size: 20416 bytes
+2026-02-05T11:15:51.495Z [DEBUG] Applied original permissions to temp file
+2026-02-05T11:15:51.495Z [DEBUG] Renaming /home/user/app/src/pages/Dashboard.tsx.tmp.535.1770290151494 to /home/user/app/src/pages/Dashboard.tsx
+2026-02-05T11:15:51.495Z [DEBUG] File /home/user/app/src/pages/Dashboard.tsx written atomically
+2026-02-05T11:15:51.509Z [DEBUG] Getting matching hook commands for PostToolUse with query: Write
+2026-02-05T11:15:51.509Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:15:51.509Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2026-02-05T11:15:51.521Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-05T11:15:51.521Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-05T11:15:51.521Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-05T11:15:51.521Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-05T11:15:53.800Z [DEBUG] Stream started - received first chunk
+2026-02-05T11:15:54.782Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-02-05T11:15:54.782Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-02-05T11:15:54.782Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:15:54.782Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-02-05T11:16:06.559Z [ERROR] "AxiosError: Error\n    at NO (/$bunfs/root/claude:27:1143)\n    at <anonymous> (/$bunfs/root/claude:32:10054)\n    at emit (node:events:92:22)\n    at endReadableNT (internal:streams/readable:862:50)\n    at processTicksAndRejections (native:7:39)\n    at request (/$bunfs/root/claude:34:2147)\n    at processTicksAndRejections (native:7:39)"
+2026-02-05T11:16:07.974Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-02-05T11:16:07.974Z [DEBUG] Found 0 hook matchers in settings
+2026-02-05T11:16:07.974Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-02-05T11:16:07.983Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-05T11:16:07.983Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-05T11:16:07.983Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-05T11:16:07.983Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-05T11:16:08.339Z [DEBUG] Stream started - received first chunk
+2026-02-05T11:16:09.730Z [DEBUG] Stream started - received first chunk

@@ -1,0 +1,27 @@
+[
+  {
+    "content": "Create design system for Schichtplaner (shift planner)",
+    "status": "completed",
+    "activeForm": "Creating design system for shift planner"
+  },
+  {
+    "content": "Build Dashboard page with shift planning functionality",
+    "status": "completed",
+    "activeForm": "Building Dashboard page"
+  },
+  {
+    "content": "Create LivingApps backend for data persistence",
+    "status": "completed",
+    "activeForm": "Creating LivingApps backend"
+  },
+  {
+    "content": "Wire up API and replace mock data",
+    "status": "completed",
+    "activeForm": "Wiring up API"
+  },
+  {
+    "content": "Build and deploy to GitHub",
+    "status": "in_progress",
+    "activeForm": "Building and deploying"
+  }
+]

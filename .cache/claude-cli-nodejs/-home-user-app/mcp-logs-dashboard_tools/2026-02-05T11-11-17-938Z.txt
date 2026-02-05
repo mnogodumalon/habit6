@@ -1,0 +1,68 @@
+[
+  {
+    "debug": "Calling MCP tool: create_apps",
+    "timestamp": "2026-02-05T11:14:25.139Z",
+    "sessionId": "37f4bde7-8275-4e3c-8c99-d0218dcdd3fc",
+    "cwd": "/home/user/app"
+  },
+  {
+    "debug": "Tool 'create_apps' completed successfully in 1s",
+    "timestamp": "2026-02-05T11:14:26.595Z",
+    "sessionId": "37f4bde7-8275-4e3c-8c99-d0218dcdd3fc",
+    "cwd": "/home/user/app"
+  },
+  {
+    "debug": "Calling MCP tool: create_apps",
+    "timestamp": "2026-02-05T11:14:30.863Z",
+    "sessionId": "37f4bde7-8275-4e3c-8c99-d0218dcdd3fc",
+    "cwd": "/home/user/app"
+  },
+  {
+    "debug": "Tool 'create_apps' completed successfully in 714ms",
+    "timestamp": "2026-02-05T11:14:31.577Z",
+    "sessionId": "37f4bde7-8275-4e3c-8c99-d0218dcdd3fc",
+    "cwd": "/home/user/app"
+  },
+  {
+    "debug": "Calling MCP tool: create_apps",
+    "timestamp": "2026-02-05T11:14:35.524Z",
+    "sessionId": "37f4bde7-8275-4e3c-8c99-d0218dcdd3fc",
+    "cwd": "/home/user/app"
+  },
+  {
+    "debug": "Tool 'create_apps' completed successfully in 903ms",
+    "timestamp": "2026-02-05T11:14:36.427Z",
+    "sessionId": "37f4bde7-8275-4e3c-8c99-d0218dcdd3fc",
+    "cwd": "/home/user/app"
+  },
+  {
+    "debug": "Calling MCP tool: create_apps",
+    "timestamp": "2026-02-05T11:14:40.260Z",
+    "sessionId": "37f4bde7-8275-4e3c-8c99-d0218dcdd3fc",
+    "cwd": "/home/user/app"
+  },
+  {
+    "debug": "Tool 'create_apps' completed successfully in 743ms",
+    "timestamp": "2026-02-05T11:14:41.003Z",
+    "sessionId": "37f4bde7-8275-4e3c-8c99-d0218dcdd3fc",
+    "cwd": "/home/user/app"
+  },
+  {
+    "debug": "Calling MCP tool: generate_typescript",
+    "timestamp": "2026-02-05T11:14:47.081Z",
+    "sessionId": "37f4bde7-8275-4e3c-8c99-d0218dcdd3fc",
+    "cwd": "/home/user/app"
+  },
+  {
+    "debug": "Tool 'generate_typescript' completed successfully in 15ms",
+    "timestamp": "2026-02-05T11:14:47.096Z",
+    "sessionId": "37f4bde7-8275-4e3c-8c99-d0218dcdd3fc",
+    "cwd": "/home/user/app"
+  },
+  {
+    "debug": "Calling MCP tool: deploy_to_github",
+    "timestamp": "2026-02-05T11:16:14.089Z",
+    "sessionId": "37f4bde7-8275-4e3c-8c99-d0218dcdd3fc",
+    "cwd": "/home/user/app"
+  }
+]
